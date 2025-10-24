@@ -9,35 +9,38 @@
 <body>
     <div id="main">
         <div id="str1">
-            <input id="input" readonly/>            
+            <input id="display" readonly/>            
         </div>
 
         <div id="str2">
-            <button id="1">1</button>
-            <button id="2">2</button>
-            <button id="3">3</button>  
-            <button id="sum">+</button>           
+            <button onclick="append('1')" id="1">1</button>
+            <button onclick="append('2') "id="2">2</button>
+            <button onclick="append('3')" id="3">3</button>  
+            <button class="operator" onclick="append('+')" id="sum">+</button>           
         </div>
 
         <div id="str3">
-            <button id="4">4</button>
-            <button id="5">5</button>
-            <button id="6">6</button> 
-            <button id="min">-</button>            
+            <button onclick="append('4')" id="4">4</button>
+            <button onclick="append('5')" id="5">5</button>
+            <button onclick="append('6')" id="6">6</button> 
+            <button class="operator" onclick="append('-')" id="min">-</button>            
         </div>
         
         <div id="str4">
-            <button id="7">7</button>
-            <button id="8">8</button>
-            <button id="9">9</button>  
-            <button id="mult">x</button>           
+            <button onclick="append('7')" id="7">7</button>
+            <button onclick="append('8')" id="8">8</button>
+            <button onclick="append('9')" id="9">9</button>  
+            <button class="operator" onclick="append('*')" id="mult">x</button>           
         </div>
 
         <div id="str5">
-            <button id="0">0</button>
-            <button id="res">=</button>
-            <button id="div">/</button>
+            <button onclick="append('0')" id="0">0</button>
+            <button onclick="clearDisplay()" id="clear">C</button>
+            <button onclick="calculate()" id="res">=</button>
+            <button class="operator" onclick="append('/')" id="div">/</button>
         </div>
     </div>
+
+    <script src="/main.js"></script>
 </body>
 </html>

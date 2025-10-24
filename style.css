@@ -5,7 +5,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ee0404 0%, #05000a 100%);
     font-family: Arial, sans-serif;
 }
 
@@ -29,7 +29,7 @@ body {
     margin-bottom: 10px;
 }
 
-#input {
+#display {
     width: 100%;
     height: 50px;
     border: none;
@@ -64,7 +64,7 @@ button:active {
     transform: scale(0.95);
 }
 
-/* Цифры */
+
 #main button[id="0"],
 #main button[id="1"],
 #main button[id="2"],
@@ -91,7 +91,7 @@ button:active {
     background: #5a6678;
 }
 
-/* Операции */
+
 #sum, #min, #mult, #div {
     background: #ed8936;
 }
@@ -100,11 +100,21 @@ button:active {
     background: #f6ad55;
 }
 
-/* Равно */
+
 #res {
     background: #48bb78;
 }
 
 #res:hover {
     background: #68d391;
+}
+
+#clear
+{
+    background-color: red;
+}
+
+#clear:hover
+{
+    background-color: red;
 }
